@@ -1,4 +1,4 @@
-import test, {page, expect} from '@playwright/test'
+import {test, expect} from '@playwright/test'
 
 test('Login page',async ({page})=>{
 
